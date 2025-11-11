@@ -1,60 +1,80 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>gMap Lite — India Navigator</title>
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/ol@latest/ol.css" />
-  <link rel="stylesheet" href="css/style.css" />
-  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600&display=swap" rel="stylesheet">
-  <script src="https://kit.fontawesome.com/a2b8f5bdc3.js" crossorigin="anonymous"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeVerse - A Creative Coding Universe</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="top-bar">
-    <div class="branding">
-      <div class="g-logo">G</div>
-      <span class="logo-text">Map Lite</span>
-    </div>
-    <div id="clock">--:--:--</div>
-  </header>
+    <header>
+        <nav>
+            <div class="logo">CodeVerse</div>
+            <ul>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#planets">Planets</a></li>
+                <li><a href="#community">Community</a></li>
+                <li><a href="#login">Login</a></li>
+            </ul>
+        </nav>
+    </header>
 
-  <div class="nav-controls">
-    <input type="text" id="destination" placeholder="Enter destination..." />
-    <button onclick="calculateRoute()"><i class="fas fa-route"></i> Navigate</button>
-    <button onclick="centerOnUser()" class="my-location"><i class="fas fa-location-arrow"></i> My Location</button>
-  </div>
+    <main>
+        <section id="hero">
+            <h1>Welcome to CodeVerse</h1>
+            <p>Your journey into the universe of creative coding starts here.</p>
+            <a href="#planets" class="cta-button">Explore the Planets</a>
+        </section>
 
-  <main>
-    <div id="map"></div>
+        <section id="planets">
+            <h2>Choose Your Planet</h2>
+            <div class="planet-container">
+                <div class="planet">
+                    <img src="https://placehold.co/150x150" alt="Python Planet">
+                    <h3>Python Planet</h3>
+                    <p>Start your journey with the versatile Python language.</p>
+                </div>
+                <div class="planet">
+                    <img src="https://placehold.co/150x150" alt="JavaScript Planet">
+                    <h3>JavaScript Planet</h3>
+                    <p>Build interactive web experiences with JavaScript.</p>
+                </div>
+                <div class="planet">
+                    <img src="https://placehold.co/150x150" alt="Creative Lab">
+                    <h3>Creative Lab</h3>
+                    <p>Experiment with visual coding and bring your ideas to life.</p>
+                </div>
+            </div>
+        </section>
 
-    <div class="info-panel">
-      <p><i class="fas fa-tachometer-alt"></i> Speed: <span id="speed">0</span> km/h</p>
-      <p><i class="fas fa-compass"></i> Direction: <span id="direction">--</span></p>
-      <p><i class="fas fa-stopwatch"></i> ETA: <span id="eta">--</span></p>
-      <p><i class="fas fa-road"></i> Distance: <span id="distance">--</span> km</p>
-      <hr />
-      <div class="traffic-legend">
-        <span class="traffic red"></span> Heavy Traffic<br>
-        <span class="traffic blue"></span> Moderate<br>
-        <span class="traffic green"></span> Clear
-      </div>
-    </div>
-  </main>
+        <section id="features">
+            <h2>Features</h2>
+            <div class="feature-container">
+                <div class="feature">
+                    <h3>Interactive Learning</h3>
+                    <p>Engage with hands-on projects and challenges.</p>
+                </div>
+                <div class="feature">
+                    <h3>Community Collaboration</h3>
+                    <p>Connect with other learners and build together.</p>
+                </div>
+                <div class="feature">
+                    <h3>Digital Portfolios</h3>
+                    <p>Showcase your projects and skills to the world.</p>
+                </div>
+            </div>
+        </section>
 
-  <footer>
-    <p>🚀 Created by <strong>Guru</strong> | Powered by OpenStreetMap + ORS</p>
-  </footer>
+        <section id="community">
+            <h2>Join the Community</h2>
+            <p>Participate in hackathons, join clubs, and make new friends.</p>
+        </section>
+    </main>
 
-  <script src="https://cdn.jsdelivr.net/npm/ol@latest/dist/ol.js"></script>
-  <script src="https://unpkg.com/axios/dist/axios.min.js"></script>
-  <script src="js/script.js"></script>
+    <footer>
+        <p>&copy; 2024 CodeVerse. All rights reserved.</p>
+    </footer>
 
-<script>
-  if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('service-worker.js')
-      .then(reg => console.log("✔ Service Worker Registered"))
-      .catch(err => console.error("❌ Service Worker Error", err));
-  }
-</script>
+    <script src="script.js"></script>
 </body>
 </html>
